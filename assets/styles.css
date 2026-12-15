@@ -233,6 +233,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .gear-table th, .gear-table td { text-align: left; vertical-align: top; padding: .55rem .6rem; border-top: 1px solid var(--line); }
 .gear-table thead th { border-top: 0; font-family: var(--font-label); color: var(--muted); font-weight: 400; }
 .gear-table tbody th { white-space: nowrap; }
+.schedule-table .schedule-group th { font-family: var(--font-label); color: var(--muted); font-weight: 400; padding-top: 1rem; }
 @media (max-width: 40rem) {
   .gear-table thead { display: none; }
   .gear-table tr { display: block; border-top: 1px solid var(--line); padding: .5rem 0; }
