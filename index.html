@@ -26,7 +26,7 @@
       <li><a href="tournament.html">Tournament</a></li>
       <li><a href="#hema">What is HEMA</a></li>
       <li><a href="#club">Our club</a></li>
-      <li><a href="#photos">Photos</a></li>
+      <li><a href="#members">Members</a></li>
       <li><a href="#documents">Documents</a></li>
       <li><a href="#sponsors">Sponsors</a></li>
     </ul>
@@ -145,59 +145,68 @@
   </div>
 </section>
 
-<section id="photos">
+<section id="members">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">at practice</p>
-      <h2>Photos</h2>
+      <p class="eyebrow">for members</p>
+      <h2>Membership dues</h2>
+      <p>Dues are $10 a month, or $100 a year, which saves you $20. You pay by card through Stripe, get a receipt by email, and can cancel any time.</p>
     </div>
-    <!-- To add a photo: save it in assets/photos/ and add another line like
-         <figure class="photo"><img src="assets/photos/your-photo.jpg" alt="Short description" loading="lazy"></figure> -->
-    <div class="gallery">
-      <figure class="photo"><img src="assets/photos/members-at-the-park.jpg" alt="Three club members smiling together on a stone footbridge in a park" loading="lazy" style="object-position: 50% 35%"></figure>
-    </div>
-    <p class="form-note photo-note">More photos are on our <a href="https://www.instagram.com/capegirardeauhema/" rel="noopener">Instagram</a>.</p>
+    <stripe-pricing-table id="dues-table" hidden></stripe-pricing-table>
+    <ul class="join-ways" id="dues-fallback">
+      <li class="join-way">
+        <span class="icon">Monthly</span>
+        <div><h3>$10 a month</h3><p class="desc">Charged to your card each month until you cancel.</p></div>
+        <a class="btn btn-secondary" id="pay-monthly" rel="noopener">Pay monthly</a>
+      </li>
+      <li class="join-way">
+        <span class="icon">Yearly</span>
+        <div><h3>$100 a year</h3><p class="desc">One payment a year, two months free compared with paying monthly.</p></div>
+        <a class="btn btn-primary" id="pay-annual" rel="noopener">Pay yearly</a>
+      </li>
+    </ul>
+    <p class="form-note join-note">Please pay with the email address the club has for you, so your dues are recorded against your name. Already paying? <a id="manage-dues" rel="noopener">Update your card, switch plans or cancel</a>.</p>
   </div>
 </section>
 
-<section id="documents">
+<section id="documents" class="band">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">club records</p>
       <h2>Documents</h2>
-      <p>Read the safety policy, and sign the code of conduct and waivers before your first practice. Files open as PDFs.</p>
+      <p>Read the safety policy, and sign the code of conduct and waivers before your first practice. Open a file to read it, or download it to print and sign.</p>
     </div>
     <ul class="docs">
       <li class="doc">
         <span class="icon">PDF</span>
         <div><h3>Safety policy</h3><p class="desc">The HEMA Alliance Safety Policy (v.11.2023) our club follows: protective gear, sparring and drilling rules, and what insurance covers.</p></div>
-        <a class="btn btn-secondary" href="documents/safety-policy.pdf" target="_blank" rel="noopener">Open</a>
+        <div class="doc-actions"><a class="btn btn-secondary" href="documents/safety-policy.pdf" target="_blank" rel="noopener">Open</a><a class="btn btn-secondary" href="documents/safety-policy.pdf" download="Cape-Girardeau-HEMA-Safety-Policy.pdf">Download</a></div>
       </li>
       <li class="doc">
         <span class="icon">PDF</span>
         <div><h3>Club bylaws</h3><p class="desc">How the club is run: membership, the board and officers, safety and training rules, and finances.</p></div>
-        <a class="btn btn-secondary" href="documents/bylaws.pdf" target="_blank" rel="noopener">Open</a>
+        <div class="doc-actions"><a class="btn btn-secondary" href="documents/bylaws.pdf" target="_blank" rel="noopener">Open</a><a class="btn btn-secondary" href="documents/bylaws.pdf" download="Cape-Girardeau-HEMA-Bylaws.pdf">Download</a></div>
       </li>
       <li class="doc">
         <span class="icon">PDF</span>
         <div><h3>Code of conduct</h3><p class="desc">Our club's standards for respect, safety and reporting concerns, plus the Meyer principles for how we train. Every member signs it.</p></div>
-        <a class="btn btn-secondary" href="documents/code-of-conduct.pdf" target="_blank" rel="noopener">Open</a>
+        <div class="doc-actions"><a class="btn btn-secondary" href="documents/code-of-conduct.pdf" target="_blank" rel="noopener">Open</a><a class="btn btn-secondary" href="documents/code-of-conduct.pdf" download="Cape-Girardeau-HEMA-Code-of-Conduct.pdf">Download</a></div>
       </li>
       <li class="doc">
         <span class="icon">PDF</span>
         <div><h3>Club liability waiver</h3><p class="desc">Everyone signs this before their first practice. A parent or guardian signs for participants under 18.</p></div>
-        <a class="btn btn-secondary" href="documents/waiver.pdf" target="_blank" rel="noopener">Open</a>
+        <div class="doc-actions"><a class="btn btn-secondary" href="documents/waiver.pdf" target="_blank" rel="noopener">Open</a><a class="btn btn-secondary" href="documents/waiver.pdf" download="Cape-Girardeau-HEMA-Waiver.pdf">Download</a></div>
       </li>
       <li class="doc">
         <span class="icon">PDF</span>
         <div><h3>HEMA Alliance waiver</h3><p class="desc">Needed for HEMA Alliance insurance coverage. Sign it too if you aren't a HEMA Alliance member.</p></div>
-        <a class="btn btn-secondary" href="documents/hema-alliance-waiver.pdf" target="_blank" rel="noopener">Open</a>
+        <div class="doc-actions"><a class="btn btn-secondary" href="documents/hema-alliance-waiver.pdf" target="_blank" rel="noopener">Open</a><a class="btn btn-secondary" href="documents/hema-alliance-waiver.pdf" download="HEMA-Alliance-Waiver.pdf">Download</a></div>
       </li>
     </ul>
   </div>
 </section>
 
-<section id="sponsors" class="band">
+<section id="sponsors">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">with thanks to</p>
@@ -233,5 +242,44 @@
 </footer>
 <!--PREVIEW-END-->
 <script src="assets/site.js"></script>
+<script>
+// Membership dues
+{
+  const DUES = {
+    pricingTableId: "prctbl_1UpXcNB6anpRNb3Wkpp4TllG",
+    publishableKey: "pk_live_51UQZv1B6anpRNb3WwacNFlsrQsk1amut05huBJOWSFNVRuITsRKiOELbQGbLViwbSOpyIkWZBLdhv2i3wh1uI9y600MBSIigLF",
+    monthlyLink: "https://buy.stripe.com/4gM28q2MU927cfj8HG93y05",
+    annualLink: "https://buy.stripe.com/14A28q0EM9274MRcXW93y04",
+    portalLink: "https://billing.stripe.com/p/login/9B614m73a6TZ9375vu93y00",
+  };
+
+  const setLink = (id, url, text) => {
+    const a = document.getElementById(id);
+    if (url) { a.href = url; return; }
+    const s = document.createElement("span");
+    s.className = "placeholder";
+    s.textContent = text;
+    a.replaceWith(s);
+  };
+  setLink("pay-monthly", DUES.monthlyLink, "link coming soon");
+  setLink("pay-annual", DUES.annualLink, "link coming soon");
+  setLink("manage-dues", DUES.portalLink, "member portal link coming soon");
+
+  // Show Stripe's pricing table when it loads; otherwise the two buttons stay.
+  if (DUES.pricingTableId && DUES.publishableKey) {
+    const table = document.getElementById("dues-table");
+    table.setAttribute("pricing-table-id", DUES.pricingTableId);
+    table.setAttribute("publishable-key", DUES.publishableKey);
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://js.stripe.com/v3/pricing-table.js";
+    s.onload = () => {
+      table.hidden = false;
+      document.getElementById("dues-fallback").hidden = true;
+    };
+    document.head.appendChild(s);
+  }
+}
+</script>
 </body>
 </html>

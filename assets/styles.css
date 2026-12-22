@@ -240,3 +240,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .gear-table th, .gear-table td { display: block; border: 0; padding: .15rem 0; }
   .gear-table td[data-label]::before { content: attr(data-label) ": "; font-weight: 600; }
 }
+
+/* Document buttons and dues */
+.doc-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+stripe-pricing-table { display: block; }
